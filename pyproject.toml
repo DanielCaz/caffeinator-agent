@@ -1,0 +1,18 @@
+[project]
+name = "caffeinator-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "strands-agents>=1.17.0",
+    "strands-agents-tools[use-computer]>=0.2.16",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.11.0",
+    "botocore[crt]>=1.41.1",
+    "flake8>=7.3.0",
+    "mypy>=1.18.2",
+]

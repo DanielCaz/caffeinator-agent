@@ -1,7 +1,7 @@
 [project]
 name = "caffeinator-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Designed to interact with your computer, manage applications, and perform various utility tasks using Anthropic's Claude models via Amazon Bedrock."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

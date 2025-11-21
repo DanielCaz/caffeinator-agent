@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "pillow>=11.3.0",
+    "pytesseract>=0.3.13",
     "strands-agents>=1.17.0",
     "strands-agents-tools[use-computer]>=0.2.16",
 ]

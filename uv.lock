@@ -255,6 +255,8 @@ name = "caffeinator-agent"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "pillow" },
+    { name = "pytesseract" },
     { name = "strands-agents" },
     { name = "strands-agents-tools", extra = ["use-computer"] },
 ]
@@ -269,6 +271,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "pillow", specifier = ">=11.3.0" },
+    { name = "pytesseract", specifier = ">=0.3.13" },
     { name = "strands-agents", specifier = ">=1.17.0" },
     { name = "strands-agents-tools", extras = ["use-computer"], specifier = ">=0.2.16" },
 ]
